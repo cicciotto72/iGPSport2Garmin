@@ -3,7 +3,7 @@ name: iGPSport to Garmin Sync
 
 on:
   schedule:
-    - cron: '03,00 * * * *'
+    - cron: '*/05 * * * *'
   workflow_dispatch:
 
 permissions:
